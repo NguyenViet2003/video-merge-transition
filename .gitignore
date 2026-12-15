@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+input/
+output/
+fashion_reel_output/
+*.mp4
